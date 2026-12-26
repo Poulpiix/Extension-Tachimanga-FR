@@ -2,27 +2,27 @@
     {
         "name": "Tachiyomi: AnimeSama",
         "pkg": "eu.kanade.tachiyomi.extension.fr.animesama",
-        "apk": "tachiyomi-fr.animesama-v1.6.1.apk",
+        "apk": "tachiyomi-fr.animesama-v1.6.4.apk",
         "lang": "fr",
-        "code": 106001,
-        "version": "1.6.1",
+        "code": 106004,
+        "version": "1.6.4",
         "nsfw": 0,
         "sources": [
             {
                 "name": "AnimeSama",
                 "lang": "fr",
                 "id": "5104384223103778991",
-                "baseUrl": "https://anime-sama.to"
+                "baseUrl": "https://anime-sama.tv"
             }
         ]
     },
     {
         "name": "Tachiyomi: Scan-Manga",
         "pkg": "eu.kanade.tachiyomi.extension.fr.scanmanga",
-        "apk": "tachiyomi-fr.scanmanga-v1.6.0.apk",
+        "apk": "tachiyomi-fr.scanmanga-v1.6.6.apk",
         "lang": "fr",
-        "code": 106000,
-        "version": "1.6.0",
+        "code": 106006,
+        "version": "1.6.6",
         "nsfw": 1,
         "sources": [
             {
@@ -140,34 +140,34 @@
     {
         "name": "Tachiyomi: Manga-Scantrad",
         "pkg": "eu.kanade.tachiyomi.extension.fr.mangascantrad",
-        "apk": "tachiyomi-fr.mangascantrad-v1.6.59.apk",
+        "apk": "tachiyomi-fr.mangascantrad-v1.6.73.apk",
         "lang": "fr",
-        "code": 106059,
-        "version": "1.6.59",
+        "code": 106073,
+        "version": "1.6.73",
         "nsfw": 1,
         "sources": [
             {
                 "name": "Manga-Scantrad",
                 "lang": "fr",
                 "id": "540252682818453285",
-                "baseUrl": "https://manga-scantrad.io"
+                "baseUrl": "https://manga-scantrad.com"
             }
         ]
     },
     {
-        "name": "Tachiyomi: Mangas-Origines.fr",
+        "name": "Tachiyomi: Mangas Kaï",
         "pkg": "eu.kanade.tachiyomi.extension.fr.mangasoriginesfr",
-        "apk": "tachiyomi-fr.mangasoriginesfr-v1.6.61.apk",
+        "apk": "tachiyomi-fr.mangasoriginesfr-v1.6.64.apk",
         "lang": "fr",
-        "code": 106061,
-        "version": "1.6.61",
+        "code": 106064,
+        "version": "1.6.64",
         "nsfw": 0,
         "sources": [
             {
-                "name": "Mangas-Origines.fr",
+                "name": "Mangas Kaï",
                 "lang": "fr",
                 "id": "4803238581797687746",
-                "baseUrl": "https://mangas-origines.fr"
+                "baseUrl": "https://mangaskai.com"
             }
         ]
     },
